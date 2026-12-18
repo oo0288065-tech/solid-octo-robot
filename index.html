@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>كود ماستر | تدريب على البرمجة بأسئلة متجددة</title>
+<meta name="description" content="كود ماستر منصة عربية للتدريب على Python وJavaScript وC++ وJava وC وHTML وCSS بأسئلة اختيار من متعدد وصح وخطأ واكتب الناتج. تدريب مجاني ومدفوع.">
+<meta name="theme-color" content="#0f1626">
+<link rel="icon" type="image/png" href="images/logo.png">
+<link rel="apple-touch-icon" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-lock" viewBox="0 0 24 24"><path d="M7 10V7a5 5 0 0 1 10 0v3h1a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1h1zm2 0h6V7a3 3 0 0 0-6 0v3z"/></symbol>
+<symbol id="i-fb" viewBox="0 0 24 24"><path d="M14 8V6.5c0-.7.3-1 1-1h2V2h-3c-3 0-4.500 1.800-4.500 4.500V8H7v3.500h2.500V22H14V11.500h2.800L17.300 8H14z"/></symbol>
+<symbol id="i-ig" viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.500a4.500 4.500 0 1 1 0 9 4.500 4.500 0 0 1 0-9zm0 2a2.500 2.500 0 1 0 0 5 2.500 2.500 0 0 0 0-5zM17.500 5.800a1.100 1.100 0 1 1 0 2.200 1.100 1.100 0 0 1 0-2.200z"/></symbol>
+<symbol id="i-tt" viewBox="0 0 24 24"><path d="M16.500 2c.3 2.400 1.700 3.900 4 4.100v3c-1.500.1-2.900-.4-4-1.200v6.600a6.200 6.200 0 1 1-6.200-6.200c.4 0 .7 0 1 .1v3.200a3 3 0 1 0 2 2.800V2h3.200z"/></symbol>
+<symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.800 13.500L3 21l4.600-1.200A9 9 0 1 0 12 3zm4.400 12.400c-.2.500-1.100 1-1.600 1-.4 0-.9.200-3-.6-2.500-1-4.100-3.600-4.200-3.800-.1-.2-1-1.300-1-2.500s.6-1.800.9-2c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.500l.8 1.900c.1.200.1.400 0 .5l-.4.600-.3.400c-.1.100-.2.300-.1.500.7 1.200 1.600 2 2.800 2.600.2.100.4.100.5-.1l.7-.9c.2-.2.3-.2.5-.1l1.800.9c.2.100.3.200.4.300 0 .2 0 .8-.2 1.300z"/></symbol>
+</svg>
+
+<header class="top"><div class="wrap bar">
+<a class="brand" href="#"><img src="images/logo.png" alt="" width="34" height="34"><b>كود ماستر</b></a>
+<nav><a href="#train">التدريب</a><a href="#plans">الاشتراكات</a><a href="#redeem">تفعيل كود</a></nav>
+<div id="auth"></div>
+</div></header>
+
+<main>
+<section class="hero wrap">
+<div>
+<h1>اتدرّب على البرمجة بأسئلة بتتغيّر كل مرة</h1>
+<p>سبع لغات وثلاث مستويات وثلاثة أنواع أسئلة: اختيار من متعدد، صح أو خطأ، واكتب الناتج بنفسك. ابدأ مجانًا وترقّى لما تحتاج.</p>
+<div class="row"><a class="btn amber" href="#train">ابدأ التدريب المجاني</a><a class="btn ghost" href="#plans">شوف الباقات</a></div>
+</div>
+<div class="term" aria-hidden="true"><div class="dots"><i></i><i></i><i></i></div><pre id="demo" dir="ltr"></pre><div class="res" id="demoRes"></div></div>
+</section>
+
+<section id="train" class="sec wrap">
+<h2>التدريب</h2>
+<p class="sub">جرّب مجانًا 15 دقيقة على المراحل 1 إلى 3 من المستوى السهل، وبعدها فعّل كود باقتك عشان تكمل.</p>
+<div class="stats">
+<div><span>نقاط الخبرة</span><b id="xp">0 XP</b></div>
+<div><span>رتبتك</span><b id="rk">مبتدئ</b></div>
+<div><span>أسئلة محلولة</span><b id="dn">0</b></div>
+<div><span>اشتراكك</span><b id="sb">مجاني</b></div>
+</div>
+<div class="filters">
+<label>اللغة<select id="lg"></select></label>
+<label>المستوى<select id="lv"></select></label>
+<label>المرحلة<select id="st"></select></label>
+</div>
+<div class="card q" id="qbox"></div>
+</section>
+
+<section id="plans" class="sec wrap">
+<h2>الباقات</h2>
+<p class="sub">اشترك على واتساب وهتستلم كود التفعيل. كل كود بيفتح باقته بس.</p>
+<div class="plans"></div>
+</section>
+
+<section id="redeem" class="sec wrap">
+<div class="card redeem">
+<div><h2>عندك كود تفعيل؟</h2><p class="sub">اكتبه هنا وهيتفتح لك محتوى باقتك على الفور.</p></div>
+<form id="rf" autocomplete="off"><input id="rc" dir="ltr" placeholder="M1-XXXX-XXXX" aria-label="كود التفعيل"><button class="btn amber" type="submit">فعّل الكود</button></form>
+<p id="rm" class="rmsg" aria-live="polite"></p>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap foot">
+<div class="soc">
+<a href="https://www.tiktok.com/@3mar7261" target="_blank" rel="noopener" aria-label="تيك توك"><svg><use href="#i-tt"/></svg></a>
+<a href="https://www.facebook.com/share/152zSjiubVj/" target="_blank" rel="noopener" aria-label="فيسبوك"><svg><use href="#i-fb"/></svg></a>
+<a href="https://www.instagram.com/0mar.id/" target="_blank" rel="noopener" aria-label="إنستجرام"><svg><use href="#i-ig"/></svg></a>
+<a data-wa target="_blank" rel="noopener" aria-label="واتساب"><svg><use href="#i-wa"/></svg></a>
+</div>
+<p>هذه المنصة من تطوير وملك المهندس عمر وائل جمعة</p>
+<p class="mut">© <span id="yr"></span> كود ماستر — جميع الحقوق محفوظة.</p>
+</div></footer>
+
+<a class="fab" data-wa target="_blank" rel="noopener" aria-label="تواصل عبر واتساب"><svg><use href="#i-wa"/></svg></a>
+<div id="toast" class="toast" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>
